@@ -1,4 +1,4 @@
-import pkg_resources
+from importlib.metadata import version
 
 from unitpy.config import CONFIG
 import unitpy.errors as errors
@@ -12,4 +12,4 @@ Q = Quantity
 __all__ = ("Unit", "Quantity", "U", "Q")
 
 # single-sourcing the package version
-__version__ = pkg_resources.require("unitpy")[0].version
+__version__ = version("unitpy")
