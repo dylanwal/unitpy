@@ -434,7 +434,7 @@ units_NIST = {
             "additional_labels": ["fahrenheit"]
         },
         "Rankine": {
-            "multiplier": 1.8,
+            "multiplier": 5/9,
             "abbr": "degR",
             "additional_labels": ["rankine"]
         }
