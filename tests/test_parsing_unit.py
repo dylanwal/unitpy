@@ -16,6 +16,10 @@ cases = [
     ["ns", {ledger.get_entry("ns"): 1}],
     ["mK", {ledger.get_entry("mK"): 1}],
     ["Gg", {ledger.get_entry("Gg"): 1}],
+    ["µm", {ledger.get_entry("um"): 1}],
+    ["μm", {ledger.get_entry("um"): 1}],
+    ["𝜇m", {ledger.get_entry("um"): 1}],
+    ["𝝁m", {ledger.get_entry("um"): 1}],
 
     # division
     ["g/ml", {ledger.get_entry("g"): 1, ledger.get_entry("ml"): -1}],

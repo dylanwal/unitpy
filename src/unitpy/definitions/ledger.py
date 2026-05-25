@@ -151,14 +151,15 @@ def add_derived_quantities():
 
 def add_with_prefix(entry: Entry):
     for pre in ledger.prefixes.values():
+        prefixed_abbrs = [abbr + entry.abbr for abbr in pre.abbr]
         ledger.add_unit(
             Entry(
                 label=pre.label + entry.label,
-                abbr=pre.abbr[0] + entry.abbr,
+                abbr=prefixed_abbrs[0],
                 base_unit=entry.base_unit,
                 multiplier=entry.multiplier,
                 prefix=pre,
-                additional_labels=get_additional_labels(pre.abbr, entry.additional_labels)
+                additional_labels=prefixed_abbrs[1:] + get_additional_labels(pre.abbr, entry.additional_labels)
             )
         )
 

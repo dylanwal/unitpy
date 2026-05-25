@@ -72,3 +72,10 @@ def test_unit_prefix2():
     u = unitpy.Unit("kPa")
     assert u.abbr == "kPa"
     assert u.multiplier == 1000
+
+
+@pytest.mark.parametrize("micro_symbol", ["µ", "μ", "𝜇", "𝝁"])
+def test_unit_micro_prefix_symbols(micro_symbol):
+    u = unitpy.Unit(f"{micro_symbol}m")
+    assert u == unitpy.Unit("um")
+    assert u.multiplier == 1e-6

@@ -151,7 +151,7 @@ class Parser:
         return None
 
     def get_unit(self) -> Unit | None:
-        match = re.match(r'[a-zA-Z_]+', self.expression[self.pos:])
+        match = re.match(r'[^+\-*/^()]+', self.expression[self.pos:])
         if match:
             value = self.expression[self.pos:self.pos + match.end()]
             if value in ledger:

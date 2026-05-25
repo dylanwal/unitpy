@@ -27,7 +27,7 @@ prefixes = {
     "femto": Prefix("femto", 1e-15, ("f",)),
     "pico": Prefix("pico", 1e-12, ("p",)),
     "nano": Prefix("nano", 1e-9, ("n",)),
-    "micro": Prefix("micro", 1e-6, ("u", "µ")),
+    "micro": Prefix("micro", 1e-6, ("u", "µ", "μ", "𝜇", "𝝁")),
     "milli": Prefix("milli", 1e-3, ("m",)),
     "centi": Prefix("centi", 1e-2, ("c",)),
     "deci": Prefix("deci", 1e-1, ("d",)),
