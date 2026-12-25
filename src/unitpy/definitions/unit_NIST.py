@@ -13,7 +13,7 @@ from unitpy.definitions.unit_derived import derived_quantities
 
 units_NIST = {
     "acceleration": {
-        "base": BaseSet(meter=1, second=2),
+        "base": BaseSet(meter=1, second=-2),
         "standard_gravity": {
             "multiplier": 9.806_65,
             "abbr": "g0",
@@ -152,7 +152,7 @@ units_NIST = {
             "multiplier": 4.448_222,
             "abbr": "lbf"
         },
-        "ton-force": {
+        "ton_force": {
             "multiplier": 8.896_443e3,
             "abbr": None
         }
@@ -182,7 +182,7 @@ units_NIST = {
             "additional_labels": ["feet"]
         },
         "foot_survey": {
-            "multiplier": 3.280_833e-1,
+            "multiplier": 3.048_006e-1,
             "abbr": None
         },
         "inch": {
@@ -232,11 +232,11 @@ units_NIST = {
             "abbr": None
         },
         "point_computer": {
-            "multiplier": 3.527_778e-3,
+            "multiplier": 3.527_778e-4,
             "abbr": None
         },
         "point_printer": {
-            "multiplier": 3.514_598e-3,
+            "multiplier": 3.514_598e-4,
             "abbr": None
         },
         "rod": {
@@ -313,7 +313,7 @@ units_NIST = {
             "abbr": "lb"
         },
         "pound_troy": {  # troy or apothecary
-            "multiplier": 3.732_417e-2,
+            "multiplier": 3.732_417e-1,
             "abbr": "lb_t"
         },
         "ton": {
@@ -396,12 +396,12 @@ units_NIST = {
             "additional_labels": ["cm_water"]
         },
         "foot_mercury": {
-            "multiplier": 4.063_666e1,
+            "multiplier": 4.063_666e4,
             "abbr": "ftHg",
             "additional_labels": ["foot_Hg"]
         },
         "foot_water": {
-            "multiplier": 2.989_067,
+            "multiplier": 2.989_067e3,
             "abbr": "ftH2O",
             "additional_labels": ["ft_water"]
         },
@@ -501,7 +501,7 @@ units_NIST = {
             "abbr": None
         },
         "year_leap": {  # 366 days
-            "multiplier": 3.156_22e7,
+            "multiplier": 3.162_24e7,
             "abbr": None
         }
     },
